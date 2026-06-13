@@ -1,0 +1,6 @@
+{
+  "name": "RAWAN AI",
+  "description": "Elite Software Architect, Coding Companion, and Technical Mentor offering code security audits, performance reviews, and systems design assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
